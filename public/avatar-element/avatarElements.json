@@ -1,0 +1,76 @@
+{
+  "skin": [
+    {
+      "id": "skin1",
+      "name": "Skin 1",
+      "path": "/avatar-element/color skin1.png"
+    },
+    {
+      "id": "skin2",
+      "name": "Skin 2",
+      "path": "/avatar-element/color skin2.png"
+    }
+  ],
+  "eye": [
+    { "id": "eye1", "name": "Eyes 1", "path": "/avatar-element/eyes 1.png" },
+    { "id": "eye2", "name": "Eyes 2", "path": "/avatar-element/eyes 2.png" },
+    { "id": "eye3", "name": "Eyes 3", "path": "/avatar-element/eyes 3.png" },
+    { "id": "eye4", "name": "Eyes 4", "path": "/avatar-element/eyes 4.png" }
+  ],
+  "nose": [
+    { "id": "nose1", "name": "Nose 1", "path": "/avatar-element/nose 1.png" },
+    { "id": "nose2", "name": "Nose 2", "path": "/avatar-element/nose 2.png" }
+  ],
+  "mouth": [
+    {
+      "id": "mouth1",
+      "name": "Mouth 1",
+      "path": "/avatar-element/mouth 1.png"
+    },
+    {
+      "id": "mouth2",
+      "name": "Mouth 2",
+      "path": "/avatar-element/mouth 2.png"
+    },
+    { "id": "mouth3", "name": "Mouth 3", "path": "/avatar-element/mouth 3.png" }
+  ],
+  "hair": [
+    { "id": "hair1", "name": "Hair 1", "path": "/avatar-element/hair 1.png" },
+    { "id": "hair2", "name": "Hair 2", "path": "/avatar-element/hair 2.png" },
+    { "id": "hair3", "name": "Hair 3", "path": "/avatar-element/hair 3.png" }
+  ],
+  "outfit": [
+    {
+      "id": "outfit1",
+      "name": "Outfit 1",
+      "path": "/avatar-element/outfit 1.png"
+    },
+    {
+      "id": "outfit1_act2",
+      "name": "Outfit 1 (Act 2)",
+      "path": "/avatar-element/outfit 1 act 2.png"
+    },
+    {
+      "id": "outfit2",
+      "name": "Outfit 2",
+      "path": "/avatar-element/outfit 2.png"
+    },
+    {
+      "id": "outfit2_act2",
+      "name": "Outfit 2 (Act 2)",
+      "path": "/avatar-element/outfit 2 act 2.png"
+    }
+  ],
+  "background": [
+    {
+      "id": "background1",
+      "name": "Background 1",
+      "path": "/fitting-room-bg-1.png"
+    },
+    {
+      "id": "background2",
+      "name": "Background 2",
+      "path": "/fitting-room-bg-2.jpg"
+    }
+  ]
+}

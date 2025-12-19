@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <g style="isolation: isolate;">
+    <g id="nose1_base" style="mix-blend-mode: color-burn; opacity: .4;">
+      <path d="M148.82,202.39c-1.73,0-3.46.02-5.18,0-1.18-.02-2.03-.59-2.37-1.73-.32-1.07.24-1.82,1.01-2.5,2.92-2.53,8.94-2.99,12.19-.88,1.26.82,2.38,1.92,1.97,3.51-.4,1.57-1.88,1.68-3.3,1.65-1.44-.04-2.88,0-4.32,0v-.03Z" style="fill: #605a70;"/>
+    </g>
+  </g>
+</svg>

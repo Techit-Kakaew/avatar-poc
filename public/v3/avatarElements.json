@@ -1,0 +1,77 @@
+{
+  "face": [
+    {
+      "id": "face",
+      "name": "Face",
+      "path": "/v3/face.svg"
+    }
+  ],
+  "body": [
+    {
+      "id": "body",
+      "name": "Body",
+      "path": "/v3/body.svg"
+    }
+  ],
+  "eye": [
+    { "id": "eye1", "name": "Eyes 1", "path": "/v3/eyes1.svg" },
+    { "id": "eye2", "name": "Eyes 2", "path": "/v3/eyes2.svg" }
+  ],
+  "glasses": [
+    { "id": "glasses", "name": "Glasses", "path": "/v3/glasses.svg" }
+  ],
+  "cap": [{ "id": "cap", "name": "Cap", "path": "/v3/cap.svg" }],
+  "nose": [
+    { "id": "nose1", "name": "Nose 1", "path": "/v3/nose1.svg" },
+    { "id": "nose2", "name": "Nose 2", "path": "/v3/nose2.svg" }
+  ],
+  "mouth": [
+    {
+      "id": "mouth1",
+      "name": "Mouth 1",
+      "path": "/v3/mouth1.svg"
+    },
+    {
+      "id": "mouth2",
+      "name": "Mouth 2",
+      "path": "/v3/mouth2.svg"
+    }
+  ],
+  "hair": [
+    { "id": "hair1", "name": "Hair 1", "path": "/v3/hair1.svg" },
+    { "id": "hair2", "name": "Hair 2", "path": "/v3/hair2.svg" }
+  ],
+  "shirt": [
+    {
+      "id": "shirt",
+      "name": "Shirt",
+      "path": "/v3/shirt.svg"
+    }
+  ],
+  "pant": [
+    {
+      "id": "pant",
+      "name": "Pant",
+      "path": "/v3/pants.svg"
+    }
+  ],
+  "shoes": [
+    {
+      "id": "shoes",
+      "name": "Shoes",
+      "path": "/v3/shoes.svg"
+    }
+  ],
+  "background": [
+    {
+      "id": "background1",
+      "name": "Background 1",
+      "path": "/fitting-room-bg-1.png"
+    },
+    {
+      "id": "background2",
+      "name": "Background 2",
+      "path": "/fitting-room-bg-2.jpg"
+    }
+  ]
+}
